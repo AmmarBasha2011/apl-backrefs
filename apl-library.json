@@ -1,20 +1,20 @@
 {
-  "name": "backrefs",
-  "package": "backrefs",
-  "version": "1.0.0",
-  "title": "مكتبة backrefs — مكتبة backrefs للغة APL للغة APL",
-  "description": "مكتبة backrefs للغة APL. كلمات عربية للغة APL تلف حزمة backrefs.",
-  "entry": "backrefs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "backrefs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "backrefs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-backrefs"
+ "name": "backrefs",
+ "package": "backrefs",
+ "version": "1.0.0",
+ "title": "مكتبة backrefs للغة APL",
+ "description": "مكتبة backrefs للغة APL. كلمات عربية للغة APL تلف حزمة backrefs.",
+ "entry": "backrefs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "backrefs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "backrefs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-backrefs"
 }
